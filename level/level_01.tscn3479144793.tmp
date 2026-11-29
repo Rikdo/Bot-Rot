@@ -1,0 +1,105 @@
+[gd_scene format=3 uid="uid://4jeny6ogg1j7"]
+
+[ext_resource type="PackedScene" uid="uid://ctoq2yfr2kced" path="res://player/player.tscn" id="1_b2jwu"]
+[ext_resource type="Material" uid="uid://cuhefyo5d2hq5" path="res://level/platform.tres" id="1_bu4tk"]
+[ext_resource type="Material" uid="uid://dkdcoyt36dvbw" path="res://level/bridge.tres" id="2_hnvvp"]
+
+[sub_resource type="Environment" id="Environment_jgkaw"]
+background_mode = 1
+background_color = Color(0.40256137, 0.74801403, 0.9769722, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.8231264, 0.6667436, 0.36259183, 1)
+tonemap_mode = 2
+fog_enabled = true
+fog_light_color = Color(0.28442773, 0.5897065, 0.9817497, 1)
+fog_sky_affect = 0.0
+fog_height = -0.8
+fog_height_density = 0.15
+
+[node name="Level 01" type="Node3D" unique_id=1892329318]
+
+[node name="Box_C" type="CSGBox3D" parent="." unique_id=501784554]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -5, 0)
+use_collision = true
+size = Vector3(10, 10, 10)
+material = ExtResource("1_bu4tk")
+
+[node name="Box_N" type="CSGBox3D" parent="." unique_id=1889302411]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -5, 16)
+use_collision = true
+size = Vector3(10, 10, 10)
+material = ExtResource("1_bu4tk")
+
+[node name="Box_NE" type="CSGBox3D" parent="." unique_id=1836388046]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, -5, 16)
+use_collision = true
+size = Vector3(10, 10, 10)
+material = ExtResource("1_bu4tk")
+
+[node name="Box_E" type="CSGBox3D" parent="." unique_id=1769165157]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, -5, 0)
+use_collision = true
+size = Vector3(10, 10, 10)
+material = ExtResource("1_bu4tk")
+
+[node name="Box_SE" type="CSGBox3D" parent="." unique_id=1674478744]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, -5, -16)
+use_collision = true
+size = Vector3(10, 10, 10)
+material = ExtResource("1_bu4tk")
+
+[node name="Box_S" type="CSGBox3D" parent="." unique_id=1178645084]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -5, -16)
+use_collision = true
+size = Vector3(10, 10, 10)
+material = ExtResource("1_bu4tk")
+
+[node name="Box_SW" type="CSGBox3D" parent="." unique_id=1617523287]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, -5, -16)
+use_collision = true
+size = Vector3(10, 10, 10)
+material = ExtResource("1_bu4tk")
+
+[node name="Box_W" type="CSGBox3D" parent="." unique_id=1576675007]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, -5, 0)
+use_collision = true
+size = Vector3(10, 10, 10)
+material = ExtResource("1_bu4tk")
+
+[node name="Box_NW" type="CSGBox3D" parent="." unique_id=184948324]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, -5, 16)
+use_collision = true
+size = Vector3(10, 10, 10)
+material = ExtResource("1_bu4tk")
+
+[node name="Bridge 1" type="CSGBox3D" parent="." unique_id=1792336312]
+transform = Transform3D(0.39999998, 0, 0, 0, 0.39999998, 0, 0, 0, 0.39999998, 8, -0.60000014, 0)
+use_collision = true
+size = Vector3(10, 3, 10)
+material = ExtResource("2_hnvvp")
+
+[node name="Bridge 4" type="CSGBox3D" parent="." unique_id=1349199492]
+transform = Transform3D(0.39999998, 0, 0, 0, 0.39999998, 0, 0, 0, 0.39999998, -8.4, -0.60000014, -0.40000004)
+use_collision = true
+size = Vector3(7, 3, 7)
+material = ExtResource("2_hnvvp")
+
+[node name="Bridge 3" type="CSGBox3D" parent="." unique_id=2049190066]
+transform = Transform3D(0.39999998, 0, 0, 0, 0.39999998, 0, 0, 0, 0.39999998, 0, -0.60000014, 8)
+use_collision = true
+size = Vector3(10, 3, 14)
+material = ExtResource("2_hnvvp")
+
+[node name="Bridge 2" type="CSGBox3D" parent="." unique_id=1541809244]
+transform = Transform3D(0.39999998, 0, 0, 0, 0.39999998, 0, 0, 0, 0.39999998, 0, 0.39999986, -8)
+use_collision = true
+size = Vector3(10, 3, 10)
+material = ExtResource("2_hnvvp")
+
+[node name="Player" parent="." unique_id=147323376 instance=ExtResource("1_b2jwu")]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=890603508]
+transform = Transform3D(0.7071068, 0.7071068, 0, 3.090862e-08, -3.090862e-08, 1.0000001, 0.70710677, -0.70710677, -4.371139e-08, 0, 14, 0)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=758007124]
+environment = SubResource("Environment_jgkaw")

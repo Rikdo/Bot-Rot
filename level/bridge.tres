@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dkdcoyt36dvbw"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_42frl"]
+load_path = "res://.godot/imported/checkboard.png-130d133a6029e1ca9a92686e2c703873.s3tc.ctex"
+
+[resource]
+albedo_color = Color(0.8346528, 0.5831431, 0, 1)
+albedo_texture = SubResource("CompressedTexture2D_42frl")
+uv1_scale = Vector3(0.2, 0.2, 0.2)
+uv1_triplanar = true

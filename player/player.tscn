@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://ctoq2yfr2kced"]
+
+[ext_resource type="PackedScene" uid="uid://df4nclayim3io" path="res://player/simple_gun/gun_model.glb" id="1_oul6g"]
+[ext_resource type="Script" uid="uid://bofdehpjqugp4" path="res://player/player.gd" id="1_rkbax"]
+[ext_resource type="Texture2D" uid="uid://bski50wn2jdeg" path="res://player/reticle.png" id="3_g1dw6"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jgkaw"]
+
+[node name="Player" type="CharacterBody3D" unique_id=147323376]
+script = ExtResource("1_rkbax")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=240252772]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9992008, 0)
+shape = SubResource("CapsuleShape3D_jgkaw")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1305706075]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4911854, 0)
+
+[node name="gun_model" parent="Camera3D" unique_id=1174513488 instance=ExtResource("1_oul6g")]
+transform = Transform3D(-0.38187924, 0.017182834, -0.042491455, 0.0067586214, 0.3737818, 0.09041007, 0.045333154, 0.08901918, -0.37142026, 0.38635042, -0.12391174, -0.48459572)
+
+[node name="Marker3D" type="Marker3D" parent="Camera3D" unique_id=985111175]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36610094, -0.06449652, -0.6932873)
+
+[node name="Reticle" type="TextureRect" parent="Camera3D" unique_id=1472982159]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -34.5
+offset_top = -34.5
+offset_right = 34.5
+offset_bottom = 34.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_g1dw6")
+expand_mode = 1
+
+[node name="Timer" type="Timer" parent="." unique_id=664847182]
+unique_name_in_owner = true
+wait_time = 0.2
+one_shot = true

@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://30100xi0ha5d"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_rrrk7"]
+load_path = "res://.godot/imported/bat_model_bat_palette.png-7ad9c3c193e1d543015fac56e3d622e5.s3tc.ctex"
+
+[resource]
+resource_name = "bat_mat"
+cull_mode = 2
+albedo_texture = SubResource("CompressedTexture2D_rrrk7")
+roughness = 0.42727274
+metadata/_gltf_primary_texture_coord = 0
